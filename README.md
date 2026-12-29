@@ -8,41 +8,34 @@
 
 </div>
 
-Oi, sou o Leo 👋 Concluí o Técnico em Informática no COTEMIG e também tenho formação técnica em Automação Industrial. Gosto de entender o que acontece entre apertar um botão e ver o resultado na tela. No meu simulador de elevador, por exemplo, cada chamada entra em uma fila e a cabine responde andar por andar.
+Oi, sou o Leo 👋 Tenho formação técnica em Informática pelo COTEMIG e em Automação Industrial. Gosto de entender o que acontece entre apertar um botão e ver o resultado na tela.
 
 **Busco estágio em TI** em Belo Horizonte e região ou remoto. Tenho interesse em desenvolvimento, suporte e infraestrutura.
 
-## Projetos em destaque
+## Experimente no navegador
 
-| Projeto | O que você pode explorar | Tecnologias |
+| ⚽ [Fut Style ↗](https://trenkiz17.github.io/futslyle-leo/) | 🛗 [Simulador de elevador ↗](https://trenkiz17.github.io/felipe-barbosa/) |
+| --- | --- |
+| Escolha um dos 20 produtos, salve favoritos e simule um pedido. | Pressione **1** e depois **4** para acompanhar a fila de chamadas e os sensores. |
+| [Código da loja](https://github.com/trenkiz17/futslyle-leo) · JavaScript e HTML | [Código do painel](https://github.com/trenkiz17/felipe-barbosa) · JavaScript e CSS |
+
+## Sistemas e dados
+
+| Projeto | O que desenvolvi | Tecnologias |
 | --- | --- | --- |
-| 🌱 [AgroRisk 2.0](https://github.com/trenkiz17/Agro_risk2.0) | Gerenciamento de propriedades, safras e condições climáticas no meu TCC. | Python, Flask, JavaScript |
-| ⚽ [Fut Style](https://trenkiz17.github.io/futslyle-leo/) | Loja com busca, filtros, carrinho e pedidos simulados. [Ver código](https://github.com/trenkiz17/futslyle-leo). | HTML, CSS, JavaScript |
-| 🛗 [Simulador de elevador](https://github.com/trenkiz17/felipe-barbosa) | Painel de quatro andares com fila de chamadas e sensores simulados. | JavaScript, HTML, CSS |
-| 📊 [Análise de transações](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python) | Limpeza de dados simulados, detecção de valores atípicos e [gráfico diário](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python/blob/main/outputs/grafico_transacoes_diarias.png). | Python, pandas, Matplotlib |
-| 💬 [FalaQ](https://github.com/trenkiz17/Sprint-05) | Cadastro de eventos e perguntas do público em uma aplicação web. | PHP, Laravel |
+| 🌱 [AgroRisk 2.0](https://github.com/trenkiz17/Agro_risk2.0) | Meu TCC sobre gestão de propriedades, safras e monitoramento do clima. | Python, Flask, JavaScript |
+| 📊 [Análise de transações](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python) | Tratamento de dados simulados, detecção de valores atípicos e [visualização da média móvel](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python/blob/main/outputs/grafico_transacoes_diarias.png). | Python, pandas, Matplotlib |
+| 💬 [FalaQ](https://github.com/trenkiz17/Sprint-05) | Salas de perguntas para eventos com paginação e formulários. | PHP, Laravel |
 
 ## Tecnologias que uso e estudo
 
-**Front-end**
-
-<img height="20" alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img height="20" alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img height="20" alt="JavaScript" src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=161616" />
-
-**Back-end**
-
-<img height="20" alt="Python" src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img height="20" alt="Flask" src="https://img.shields.io/badge/FLASK-151515?style=for-the-badge&logo=flask&logoColor=white" /> <img height="20" alt="C Sharp" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=sharp&logoColor=white" />
-
-**Sistemas operacionais**
-
-<img height="20" alt="Windows" src="https://img.shields.io/badge/WINDOWS-4682B4?style=for-the-badge&logo=windows&logoColor=white" /> <img height="20" alt="Ubuntu" src="https://img.shields.io/badge/UBUNTU-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-
-**Banco de dados**
-
-<img height="20" alt="MySQL" src="https://img.shields.io/badge/MYSQL-00618A?style=for-the-badge&logo=mysql&logoColor=white" /> <img height="20" alt="SQLite" src="https://img.shields.io/badge/SQLITE-00607E?style=for-the-badge&logo=sqlite&logoColor=white" />
-
-**Ferramentas**
-
-<img height="20" alt="Git" src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img height="20" alt="GitHub" src="https://img.shields.io/badge/GITHUB-202020?style=for-the-badge&logo=github&logoColor=white" /> <img height="20" alt="VS Code" src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /> <img height="20" alt="Microsoft 365" src="https://img.shields.io/badge/MICROSOFT_365-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
+| Área | Tecnologias |
+| --- | --- |
+| Front-end | <img height="20" alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img height="20" alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img height="20" alt="JavaScript" src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=161616" /> |
+| Back-end | <img height="20" alt="Python" src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img height="20" alt="Flask" src="https://img.shields.io/badge/FLASK-151515?style=for-the-badge&logo=flask&logoColor=white" /> <img height="20" alt="C Sharp" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=sharp&logoColor=white" /> |
+| Sistemas | <img height="20" alt="Windows" src="https://img.shields.io/badge/WINDOWS-4682B4?style=for-the-badge&logo=windows&logoColor=white" /> <img height="20" alt="Ubuntu" src="https://img.shields.io/badge/UBUNTU-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" /> |
+| Banco de dados | <img height="20" alt="MySQL" src="https://img.shields.io/badge/MYSQL-00618A?style=for-the-badge&logo=mysql&logoColor=white" /> <img height="20" alt="SQLite" src="https://img.shields.io/badge/SQLITE-00607E?style=for-the-badge&logo=sqlite&logoColor=white" /> |
+| Ferramentas | <img height="20" alt="Git" src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img height="20" alt="GitHub" src="https://img.shields.io/badge/GITHUB-202020?style=for-the-badge&logo=github&logoColor=white" /> <img height="20" alt="VS Code" src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /> <img height="20" alt="Microsoft 365" src="https://img.shields.io/badge/MICROSOFT_365-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" /> |
 
 ## 🐍 Atividade no GitHub
 
