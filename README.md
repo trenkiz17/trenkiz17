@@ -8,7 +8,7 @@
 
 </div>
 
-Sou o Leo 👋 Sou técnico em Automação Industrial e curso Técnico em Informática no COTEMIG. Gosto de entender o que acontece entre apertar um botão e ver o resultado na tela. No meu simulador de elevador, por exemplo, cada chamada entra em uma fila e a cabine responde andar por andar.
+Oi, sou o Leo 👋 Concluí o Técnico em Informática no COTEMIG e também tenho formação técnica em Automação Industrial. Gosto de entender o que acontece entre apertar um botão e ver o resultado na tela. No meu simulador de elevador, por exemplo, cada chamada entra em uma fila e a cabine responde andar por andar.
 
 **Busco estágio em TI** em Belo Horizonte e região ou remoto. Tenho interesse em desenvolvimento, suporte e infraestrutura.
 
@@ -17,10 +17,10 @@ Sou o Leo 👋 Sou técnico em Automação Industrial e curso Técnico em Inform
 | Projeto | O que você pode explorar | Tecnologias |
 | --- | --- | --- |
 | 🌱 [AgroRisk 2.0](https://github.com/trenkiz17/Agro_risk2.0) | Gerenciamento de propriedades, safras e condições climáticas no meu TCC. | Python, Flask, JavaScript |
+| ⚽ [Fut Style](https://trenkiz17.github.io/futslyle-leo/) | Loja com busca, filtros, carrinho e pedidos simulados. [Ver código](https://github.com/trenkiz17/futslyle-leo). | HTML, CSS, JavaScript |
 | 🛗 [Simulador de elevador](https://github.com/trenkiz17/felipe-barbosa) | Painel de quatro andares com fila de chamadas e sensores simulados. | JavaScript, HTML, CSS |
 | 📊 [Análise de transações](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python) | Limpeza de dados simulados, detecção de valores atípicos e [gráfico diário](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python/blob/main/outputs/grafico_transacoes_diarias.png). | Python, pandas, Matplotlib |
 | 💬 [FalaQ](https://github.com/trenkiz17/Sprint-05) | Cadastro de eventos e perguntas do público em uma aplicação web. | PHP, Laravel |
-| ⚽ [Futstyle](https://github.com/trenkiz17/futslyle-leo) | Protótipo de loja esportiva com galeria de produtos e carrinho. | HTML, CSS, JavaScript |
 
 ## Tecnologias que uso e estudo
 
