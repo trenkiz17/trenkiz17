@@ -19,6 +19,8 @@ Oi, sou o Leo 👋 Tenho formação técnica em Informática pelo COTEMIG e em A
 | Escolha um dos 20 produtos, salve favoritos e simule um pedido. | Pressione **1** e depois **4** para acompanhar a fila de chamadas e os sensores. |
 | [Código da loja](https://github.com/trenkiz17/futslyle-leo) · JavaScript e HTML | [Código do painel](https://github.com/trenkiz17/felipe-barbosa) · JavaScript e CSS |
 
+[**Agenda local ↗**](https://trenkiz17.github.io/-LocalStorage/) · Pesquise por “Fabio” sem acento, marque um favorito e recarregue a página para testar o armazenamento no navegador. [Ver código](https://github.com/trenkiz17/-LocalStorage)
+
 ## Sistemas e dados
 
 | Projeto | O que desenvolvi | Tecnologias |
