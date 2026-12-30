@@ -21,10 +21,10 @@ Oi, sou o Leo 👋 Tenho formação técnica em Informática pelo COTEMIG e em A
 
 ## Experimente no navegador
 
-| ⚽ [Fut Style ↗](https://trenkiz17.github.io/futslyle-leo/) | 🛗 [Simulador de elevador ↗](https://trenkiz17.github.io/felipe-barbosa/) |
+| ⚽ [Fut Style ↗](https://trenkiz17.github.io/futslyle-leo/) | 🛗 [Simulador de elevador ↗](https://trenkiz17.github.io/elevador-3d/) |
 | --- | --- |
-| Escolha um produto, salve favoritos e simule um pedido. | Pressione **1** e depois **4** para acompanhar a fila de chamadas e os sensores. |
-| [Código da loja](https://github.com/trenkiz17/futslyle-leo) · JavaScript e HTML | [Código do painel](https://github.com/trenkiz17/felipe-barbosa) · JavaScript e CSS |
+| Escolha um produto, salve favoritos e simule um pedido. | Use **Testar rota** para acompanhar a fila de chamadas, as portas e os sensores. |
+| [Código da loja](https://github.com/trenkiz17/futslyle-leo) · JavaScript e HTML | [Código do painel](https://github.com/trenkiz17/elevador-3d) · JavaScript e CSS |
 
 | 🍲 [Xexéu 5 ↗](https://trenkiz17.github.io/xexeu5beerrestaurante/) | 📒 [Agenda local ↗](https://trenkiz17.github.io/-LocalStorage/) |
 | --- | --- |

@@ -11,7 +11,7 @@ Separei os projetos por área para mostrar como usei cada tecnologia. As demonst
 | [Xexéu 5](https://trenkiz17.github.io/xexeu5beerrestaurante/) | Monte uma marmita e ajuste a quantidade na sacola. | [Cardápio](https://github.com/trenkiz17/xexeu5beerrestaurante) |
 | [Agenda local](https://trenkiz17.github.io/-LocalStorage/) | Busca sem acentos, favoritos e tema persistente. | [JavaScript e localStorage](https://github.com/trenkiz17/-LocalStorage) |
 | [Fut Style](https://trenkiz17.github.io/futslyle-leo/) | Filtros, seleção de tamanho e resumo de um pedido simulado. | [Loja](https://github.com/trenkiz17/futslyle-leo) |
-| [Simulador de elevador](https://trenkiz17.github.io/felipe-barbosa/) | Fila de chamadas, sensores e controle pelo teclado. | [Painel](https://github.com/trenkiz17/felipe-barbosa) |
+| [Simulador de elevador](https://trenkiz17.github.io/elevador-3d/) | Fila de chamadas, sensores e controle pelo teclado. | [Painel](https://github.com/trenkiz17/elevador-3d) |
 
 
 ## Python e dados
@@ -23,11 +23,8 @@ Separei os projetos por área para mostrar como usei cada tecnologia. As demonst
 
 ## PHP e Laravel
 
-- [FalaQ](https://github.com/trenkiz17/Sprint-05) — perguntas e eventos, com links para as etapas do trabalho.
-- [API de livros](https://github.com/trenkiz17/provatpa) — Laravel 12 com validação de ISBN, edição parcial via PATCH e testes de integração.
+- [FalaQ](https://github.com/trenkiz17/Sprint-05) — perguntas e eventos, com salas e paginação das perguntas.
 
-## Histórico acadêmico
+## Como testar o elevador
 
-O [protótipo do elevador](https://github.com/trenkiz17/trabaiolipe) mostra o estudo inicial de movimento da cabine. O [simulador atual](https://github.com/trenkiz17/felipe-barbosa) acrescenta fila de chamadas e controle pelo teclado.
-
-Os exercícios de [Flexbox](https://github.com/trenkiz17/flex_leo) e [CSS Grid](https://github.com/trenkiz17/gridleo) estão arquivados. O [histórico do FalaQ](https://github.com/trenkiz17/Sprint-05#evolução-do-projeto) reúne as etapas anteriores e o ZIP da etapa 6.
+Abra o [simulador](https://trenkiz17.github.io/elevador-3d/), escolha uma velocidade e pressione **Testar rota**. Acompanhe a fila e o histórico das últimas viagens. [Ver código e testes](https://github.com/trenkiz17/elevador-3d).
