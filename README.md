@@ -19,7 +19,10 @@ Oi, sou o Leo 👋 Tenho formação técnica em Informática pelo COTEMIG e em A
 | Escolha um dos 20 produtos, salve favoritos e simule um pedido. | Pressione **1** e depois **4** para acompanhar a fila de chamadas e os sensores. |
 | [Código da loja](https://github.com/trenkiz17/futslyle-leo) · JavaScript e HTML | [Código do painel](https://github.com/trenkiz17/felipe-barbosa) · JavaScript e CSS |
 
-[**Agenda local ↗**](https://trenkiz17.github.io/-LocalStorage/) · Pesquise por “Fabio” sem acento, marque um favorito e recarregue a página para testar o armazenamento no navegador. [Ver código](https://github.com/trenkiz17/-LocalStorage)
+| 🍲 [Xexéu 5 ↗](https://trenkiz17.github.io/xexeu5beerrestaurante/) | 📒 [Agenda local ↗](https://trenkiz17.github.io/-LocalStorage/) |
+| --- | --- |
+| Monte uma marmita e mude a quantidade na sacola para conferir o total. | Pesquise por “Fabio” sem acento, marque um favorito e recarregue a página. |
+| [Código do cardápio](https://github.com/trenkiz17/xexeu5beerrestaurante) · JavaScript e testes com Node.js | [Código da agenda](https://github.com/trenkiz17/-LocalStorage) · JavaScript e localStorage |
 
 ## Sistemas e dados
 
