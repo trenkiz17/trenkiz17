@@ -4,55 +4,28 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1600&color=16B8B1&center=true&vCenter=true&width=460&height=38&lines=Inform%C3%A1tica+%2B+Automa%C3%A7%C3%A3o+Industrial;Do+sensor+%C3%A0+interface;Do+CSV+ao+gr%C3%A1fico" alt="Informática e Automação Industrial" />
 
-[LinkedIn](https://www.linkedin.com/in/leonardo-barbosa-silva-b9122734b/) · [Estudos e exercícios](https://github.com/trenkiz17/trenkiz17/tree/main/estudos)
+[Portfólio](https://trenkiz17.github.io/portifolio/) · [Central de Projetos](https://trenkiz17.github.io/portifolio/central/) · [LinkedIn](https://www.linkedin.com/in/leonardo-barbosa-silva-b9122734b/)
 
 </div>
 
-Oi, sou o Leo 👋 Tenho formação técnica em Informática pelo COTEMIG e em Automação Industrial. Gosto de entender o que acontece entre apertar um botão e ver o resultado na tela.
+Oi, sou o Leo 👋 Busco **estágio em TI** em Belo Horizonte e região ou remoto. Tenho interesse em suporte, infraestrutura, desenvolvimento e automação.
 
-**Busco estágio em TI** em Belo Horizonte e região ou remoto. Tenho interesse em desenvolvimento, suporte e infraestrutura.
+Concluí as disciplinas do curso técnico em Informática no COTEMIG. Falta o estágio obrigatório para receber o diploma. Também concluí o curso técnico em Automação Industrial no SESI SENAI.
 
-## Em destaque
+## Por onde começar
 
-| 🌱 [AgroRisk 2.0 · Meu TCC](https://github.com/trenkiz17/Agro_risk2.0) | 💻 [Portfólio pessoal ↗](https://trenkiz17.github.io/portifolio/) |
-| --- | --- |
-| Sistema para acompanhar propriedades, safras e condições climáticas. Integra uma API em Flask à interface web. | Minha formação e meus projetos em português e inglês. Experimente as demos e alterne entre os temas claro e escuro. |
-| [Explorar o código](https://github.com/trenkiz17/Agro_risk2.0) · Python, Flask e JavaScript | [Ver o código do site](https://github.com/trenkiz17/portifolio) · HTML, CSS e JavaScript |
-
-## Laboratório de projetos
-
-**[Abrir a Central de Projetos →](https://trenkiz17.github.io/portifolio/central/)** · Teste nove aplicações no navegador com instruções passo a passo e exemplos de uso.
-
-| Código | Acesso | O que experimentar |
+| Área | Projeto | Experimente |
 | --- | --- | --- |
-| [IndusView](https://github.com/trenkiz17/IndusView) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/IndusView/) | Opere uma planta virtual, provoque uma falha na bomba e acompanhe o nível dos tanques. |
-| [ChamadoTI](https://github.com/trenkiz17/ChamadoTI) | [Instalação local](https://github.com/trenkiz17/ChamadoTI#comece-em-três-passos) | Conheça a central de suporte com chamados, inventário, prazos de SLA e perfis de acesso. |
-| [PC Doctor](https://github.com/trenkiz17/PC-Doctor) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/PC-Doctor/) | Explore a prévia simulada ou baixe o monitor para medir CPU, memória e disco localmente. |
-| [LabOS](https://github.com/trenkiz17/LabOS) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/LabOS/) | Abra janelas, salve notas e alterne entre os aplicativos do desktop virtual. |
-| [StockFlow](https://github.com/trenkiz17/StockFlow) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/StockFlow/) | Registre movimentações por código de barras e veja quais produtos precisam de reposição. |
-| [EnergyTrack](https://github.com/trenkiz17/EnergyTrack) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/EnergyTrack/) | Compare o consumo mensal dos aparelhos e simule uma redução no tempo de uso. |
-| [AutoOffice](https://github.com/trenkiz17/AutoOffice) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/AutoOffice/) | Remova duplicatas de um CSV no navegador ou organize cópias por extensão com Python. |
-| [AgendaPro](https://github.com/trenkiz17/AgendaPro) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/AgendaPro/) | Agende serviços, detecte conflitos por profissional e exporte compromissos para o calendário. |
-| [FinControl](https://github.com/trenkiz17/FinControl) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/FinControl/) | Registre receitas e despesas e acompanhe a evolução de uma meta mensal. |
+| Suporte | [ChamadoTI](https://github.com/trenkiz17/ChamadoTI) · Flask e SQLite | [Abra um chamado e acompanhe a solução](https://trenkiz17.github.io/portifolio/central/#ChamadoTI) |
+| Automação | [IndusView](https://github.com/trenkiz17/IndusView) · JavaScript e SVG | [Simule uma falha e observe a vazão](https://trenkiz17.github.io/portifolio/central/#IndusView) |
+| Infraestrutura | [PC Doctor](https://github.com/trenkiz17/PC-Doctor) · Python e psutil | [Compare picos de CPU e memória na simulação](https://trenkiz17.github.io/portifolio/central/#PC-Doctor) |
+| Desenvolvimento web | [Fut Style](https://github.com/trenkiz17/futslyle-leo) · JavaScript | [Monte um pedido com tamanhos diferentes](https://trenkiz17.github.io/futslyle-leo/) |
 
-## Experimente no navegador
+### 🌱 [AgroRisk 2.0 · Trabalho de conclusão de curso](https://github.com/trenkiz17/Agro_risk2.0)
 
-| ⚽ [Fut Style ↗](https://trenkiz17.github.io/futslyle-leo/) | 🛗 [Simulador de elevador ↗](https://trenkiz17.github.io/elevador-3d/) |
-| --- | --- |
-| Escolha um produto, salve favoritos e simule um pedido. | Use **Testar rota** para acompanhar a fila de chamadas, as portas e os sensores. |
-| [Código da loja](https://github.com/trenkiz17/futslyle-leo) · JavaScript e HTML | [Código do painel](https://github.com/trenkiz17/elevador-3d) · JavaScript e CSS |
+Sistema de gestão agrícola que reúne propriedades, safras e condições climáticas. A interface web se comunica com uma API em Flask.
 
-| 🍲 [Xexéu 5 ↗](https://trenkiz17.github.io/xexeu5beerrestaurante/) | 📒 [Agenda local ↗](https://trenkiz17.github.io/-LocalStorage/) |
-| --- | --- |
-| Monte uma marmita e mude a quantidade na sacola para conferir o total. | Pesquise por “Fabio” sem acento, marque um favorito e recarregue a página. |
-| [Código do cardápio](https://github.com/trenkiz17/xexeu5beerrestaurante) · JavaScript e testes com Node.js | [Código da agenda](https://github.com/trenkiz17/-LocalStorage) · JavaScript e localStorage |
-
-## Sistemas e dados
-
-| Projeto | O que desenvolvi | Tecnologias |
-| --- | --- | --- |
-| 📊 [Análise de transações](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python) | Tratamento de dados simulados, detecção de valores atípicos e [visualização da média móvel](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python/blob/main/outputs/grafico_transacoes_diarias.png). | Python, pandas, Matplotlib |
-| 💬 [FalaQ](https://github.com/trenkiz17/Sprint-05) | Salas de perguntas para eventos com paginação e formulários. | PHP, Laravel |
+[**Ver todos os projetos por área →**](https://github.com/trenkiz17/trenkiz17/tree/main/estudos) · [Explorar nove guias interativos](https://trenkiz17.github.io/portifolio/central/)
 
 ## Tecnologias que uso e estudo
 
