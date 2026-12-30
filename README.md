@@ -19,6 +19,20 @@ Oi, sou o Leo 👋 Tenho formação técnica em Informática pelo COTEMIG e em A
 | Sistema para acompanhar propriedades, safras e condições climáticas. Integra uma API em Flask à interface web. | Minha formação e meus projetos em português e inglês. Experimente as demos e alterne entre os temas claro e escuro. |
 | [Explorar o código](https://github.com/trenkiz17/Agro_risk2.0) · Python, Flask e JavaScript | [Ver o código do site](https://github.com/trenkiz17/portifolio) · HTML, CSS e JavaScript |
 
+## Laboratório de projetos
+
+| Código | Acesso | O que experimentar |
+| --- | --- | --- |
+| [IndusView](https://github.com/trenkiz17/IndusView) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/IndusView/) | Opere uma planta virtual, provoque uma falha na bomba e acompanhe o nível dos tanques. |
+| [ChamadoTI](https://github.com/trenkiz17/ChamadoTI) | [Instalação local](https://github.com/trenkiz17/ChamadoTI#comece-em-três-passos) | Conheça a central de suporte com chamados, inventário, prazos de SLA e perfis de acesso. |
+| [PC Doctor](https://github.com/trenkiz17/PC-Doctor) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/PC-Doctor/) | Explore a prévia simulada ou baixe o monitor para medir CPU, memória e disco localmente. |
+| [LabOS](https://github.com/trenkiz17/LabOS) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/LabOS/) | Abra janelas, salve notas e alterne entre os aplicativos do desktop virtual. |
+| [StockFlow](https://github.com/trenkiz17/StockFlow) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/StockFlow/) | Registre movimentações por código de barras e veja quais produtos precisam de reposição. |
+| [EnergyTrack](https://github.com/trenkiz17/EnergyTrack) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/EnergyTrack/) | Compare o consumo mensal dos aparelhos e simule uma redução no tempo de uso. |
+| [AutoOffice](https://github.com/trenkiz17/AutoOffice) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/AutoOffice/) | Remova duplicatas de um CSV no navegador ou organize cópias por extensão com Python. |
+| [AgendaPro](https://github.com/trenkiz17/AgendaPro) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/AgendaPro/) | Agende serviços, detecte conflitos por profissional e exporte compromissos para o calendário. |
+| [FinControl](https://github.com/trenkiz17/FinControl) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/FinControl/) | Registre receitas e despesas e acompanhe a evolução de uma meta mensal. |
+
 ## Experimente no navegador
 
 | ⚽ [Fut Style ↗](https://trenkiz17.github.io/futslyle-leo/) | 🛗 [Simulador de elevador ↗](https://trenkiz17.github.io/elevador-3d/) |
