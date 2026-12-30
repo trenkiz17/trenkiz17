@@ -21,6 +21,8 @@ Oi, sou o Leo 👋 Tenho formação técnica em Informática pelo COTEMIG e em A
 
 ## Laboratório de projetos
 
+**[Abrir a Central de Projetos →](https://trenkiz17.github.io/portifolio/central/)** · Teste nove aplicações no navegador com instruções passo a passo e exemplos de uso.
+
 | Código | Acesso | O que experimentar |
 | --- | --- | --- |
 | [IndusView](https://github.com/trenkiz17/IndusView) | [Demonstração](https://trenkiz17.github.io/portifolio/apps/IndusView/) | Opere uma planta virtual, provoque uma falha na bomba e acompanhe o nível dos tanques. |
