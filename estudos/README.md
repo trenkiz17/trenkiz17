@@ -2,15 +2,17 @@
 
 Separei os projetos por área para mostrar como usei cada tecnologia. As demonstrações rodam no navegador. Os exemplos com banco de dados têm instruções no repositório.
 
+[Portfólio bilíngue](https://trenkiz17.github.io/portifolio/) · [Perfil](https://github.com/trenkiz17)
+
 ## Interfaces e JavaScript
 
 | Projeto | O que experimentar | Código |
 | --- | --- | --- |
+| [Xexéu 5](https://trenkiz17.github.io/xexeu5beerrestaurante/) | Monte uma marmita e ajuste a quantidade na sacola. | [Cardápio](https://github.com/trenkiz17/xexeu5beerrestaurante) |
 | [Agenda local](https://trenkiz17.github.io/-LocalStorage/) | Busca sem acentos, favoritos e tema persistente. | [JavaScript e localStorage](https://github.com/trenkiz17/-LocalStorage) |
 | [Fut Style](https://trenkiz17.github.io/futslyle-leo/) | Filtros, seleção de tamanho e resumo de um pedido simulado. | [Loja](https://github.com/trenkiz17/futslyle-leo) |
 | [Simulador de elevador](https://trenkiz17.github.io/felipe-barbosa/) | Fila de chamadas, sensores e controle pelo teclado. | [Painel](https://github.com/trenkiz17/felipe-barbosa) |
 
-Outros exercícios de layout incluem [Flexbox](https://github.com/trenkiz17/flex_leo) e [galeria com CSS Grid](https://github.com/trenkiz17/gridleo).
 
 ## Python e dados
 
@@ -23,3 +25,7 @@ Outros exercícios de layout incluem [Flexbox](https://github.com/trenkiz17/flex
 
 - [FalaQ](https://github.com/trenkiz17/Sprint-05) — perguntas e eventos, com links para as etapas do trabalho.
 - [API de livros](https://github.com/trenkiz17/provatpa) — exercício de rotas e recursos HTTP.
+
+## Histórico acadêmico
+
+Os exercícios de [Flexbox](https://github.com/trenkiz17/flex_leo) e [CSS Grid](https://github.com/trenkiz17/gridleo) estão arquivados. O [histórico do FalaQ](https://github.com/trenkiz17/Sprint-05#evolução-do-projeto) reúne as etapas anteriores e o ZIP da etapa 6.

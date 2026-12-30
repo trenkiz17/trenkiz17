@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1600&color=16B8B1&center=true&vCenter=true&width=460&height=38&lines=Inform%C3%A1tica+%2B+Automa%C3%A7%C3%A3o+Industrial;Do+sensor+%C3%A0+interface;Do+CSV+ao+gr%C3%A1fico" alt="Informática e Automação Industrial" />
 
-[Portfólio](https://trenkiz17.github.io/portifolio/) · [LinkedIn](https://www.linkedin.com/in/leonardo-barbosa-silva-b9122734b/) · [Estudos e exercícios](https://github.com/trenkiz17/trenkiz17/tree/main/estudos)
+[LinkedIn](https://www.linkedin.com/in/leonardo-barbosa-silva-b9122734b/) · [Estudos e exercícios](https://github.com/trenkiz17/trenkiz17/tree/main/estudos)
 
 </div>
 
@@ -12,11 +12,18 @@ Oi, sou o Leo 👋 Tenho formação técnica em Informática pelo COTEMIG e em A
 
 **Busco estágio em TI** em Belo Horizonte e região ou remoto. Tenho interesse em desenvolvimento, suporte e infraestrutura.
 
+## Em destaque
+
+| 🌱 [AgroRisk 2.0 · Meu TCC](https://github.com/trenkiz17/Agro_risk2.0) | 💻 [Portfólio pessoal ↗](https://trenkiz17.github.io/portifolio/) |
+| --- | --- |
+| Sistema para acompanhar propriedades, safras e condições climáticas. Integra uma API em Flask à interface web. | Minha formação e meus projetos em português e inglês. Experimente as demos e alterne entre os temas claro e escuro. |
+| [Explorar o código](https://github.com/trenkiz17/Agro_risk2.0) · Python, Flask e JavaScript | [Ver o código do site](https://github.com/trenkiz17/portifolio) · HTML, CSS e JavaScript |
+
 ## Experimente no navegador
 
 | ⚽ [Fut Style ↗](https://trenkiz17.github.io/futslyle-leo/) | 🛗 [Simulador de elevador ↗](https://trenkiz17.github.io/felipe-barbosa/) |
 | --- | --- |
-| Escolha um dos 20 produtos, salve favoritos e simule um pedido. | Pressione **1** e depois **4** para acompanhar a fila de chamadas e os sensores. |
+| Escolha um produto, salve favoritos e simule um pedido. | Pressione **1** e depois **4** para acompanhar a fila de chamadas e os sensores. |
 | [Código da loja](https://github.com/trenkiz17/futslyle-leo) · JavaScript e HTML | [Código do painel](https://github.com/trenkiz17/felipe-barbosa) · JavaScript e CSS |
 
 | 🍲 [Xexéu 5 ↗](https://trenkiz17.github.io/xexeu5beerrestaurante/) | 📒 [Agenda local ↗](https://trenkiz17.github.io/-LocalStorage/) |
@@ -28,7 +35,6 @@ Oi, sou o Leo 👋 Tenho formação técnica em Informática pelo COTEMIG e em A
 
 | Projeto | O que desenvolvi | Tecnologias |
 | --- | --- | --- |
-| 🌱 [AgroRisk 2.0](https://github.com/trenkiz17/Agro_risk2.0) | Meu TCC sobre gestão de propriedades, safras e monitoramento do clima. | Python, Flask, JavaScript |
 | 📊 [Análise de transações](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python) | Tratamento de dados simulados, detecção de valores atípicos e [visualização da média móvel](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python/blob/main/outputs/grafico_transacoes_diarias.png). | Python, pandas, Matplotlib |
 | 💬 [FalaQ](https://github.com/trenkiz17/Sprint-05) | Salas de perguntas para eventos com paginação e formulários. | PHP, Laravel |
 
