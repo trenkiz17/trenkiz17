@@ -30,8 +30,7 @@ No AgroRisk, o produtor **desenha os limites da propriedade no mapa**. O sistema
 
 [**Ver todos os projetos por área →**](https://github.com/trenkiz17/trenkiz17/tree/main/estudos)
 
-<details>
-<summary><strong>Tecnologias que uso e estudo</strong></summary>
+## Tecnologias que uso e estudo
 
 | Área | Tecnologias |
 | --- | --- |
@@ -40,8 +39,6 @@ No AgroRisk, o produtor **desenha os limites da propriedade no mapa**. O sistema
 | Sistemas | <img height="20" alt="Windows" src="https://img.shields.io/badge/WINDOWS-4682B4?style=for-the-badge&logo=windows&logoColor=white" /> <img height="20" alt="Ubuntu" src="https://img.shields.io/badge/UBUNTU-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" /> |
 | Banco de dados | <img height="20" alt="MySQL" src="https://img.shields.io/badge/MYSQL-00618A?style=for-the-badge&logo=mysql&logoColor=white" /> <img height="20" alt="SQLite" src="https://img.shields.io/badge/SQLITE-00607E?style=for-the-badge&logo=sqlite&logoColor=white" /> |
 | Ferramentas | <img height="20" alt="Git" src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img height="20" alt="GitHub" src="https://img.shields.io/badge/GITHUB-202020?style=for-the-badge&logo=github&logoColor=white" /> <img height="20" alt="VS Code" src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /> <img height="20" alt="Microsoft 365" src="https://img.shields.io/badge/MICROSOFT_365-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" /> |
-
-</details>
 
 ## 🐍 Atividade no GitHub
 
