@@ -1,33 +1,37 @@
+<img width="100%" src="https://raw.githubusercontent.com/trenkiz17/trenkiz17/main/assets/leonardo-ti.svg" alt="Leonardo Barbosa Silva • Informática e Automação Industrial" />
+
 <div align="center">
 
-# Leonardo Barbosa Silva
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1600&color=16B8B1&center=true&vCenter=true&width=460&height=38&lines=Inform%C3%A1tica+%2B+Automa%C3%A7%C3%A3o+Industrial;Do+sensor+%C3%A0+interface;Do+CSV+ao+gr%C3%A1fico" alt="Informática e Automação Industrial" />
-
-[Portfólio](https://trenkiz17.github.io/portifolio/) · [Central de Projetos](https://trenkiz17.github.io/portifolio/central/) · [LinkedIn](https://www.linkedin.com/in/leonardo-barbosa-silva-b9122734b/)
+[**Portfólio**](https://trenkiz17.github.io/portifolio/)　·　[**Central de Projetos**](https://trenkiz17.github.io/portifolio/central/)　·　[**LinkedIn**](https://www.linkedin.com/in/leonardo-barbosa-silva-b9122734b/)
 
 </div>
 
-Oi, sou o Leo 👋 Busco **estágio em TI** em Belo Horizonte e região ou remoto. Tenho interesse em suporte, infraestrutura, desenvolvimento e automação.
+Oi, sou o Leo 👋 Busco **estágio em TI em Belo Horizonte e região ou remoto**. Gosto de investigar falhas, desde um computador com a memória no limite até uma bomba que parou de abastecer um tanque em uma simulação.
 
-Concluí as disciplinas do curso técnico em Informática no COTEMIG. Falta o estágio obrigatório para receber o diploma. Também concluí o curso técnico em Automação Industrial no SESI SENAI.
+Concluí as disciplinas de Informática no COTEMIG e estou em busca do estágio obrigatório. Também concluí o técnico em Automação Industrial no SESI SENAI.
 
-## Por onde começar
+## 🌱 AgroRisk · Projeto de conclusão de curso
 
-| Área | Projeto | Experimente |
-| --- | --- | --- |
-| Suporte | [ChamadoTI](https://github.com/trenkiz17/ChamadoTI) · Flask e SQLite | [Abra um chamado e acompanhe a solução](https://trenkiz17.github.io/portifolio/central/#ChamadoTI) |
-| Automação | [IndusView](https://github.com/trenkiz17/IndusView) · JavaScript e SVG | [Simule uma falha e observe a vazão](https://trenkiz17.github.io/portifolio/central/#IndusView) |
-| Infraestrutura | [PC Doctor](https://github.com/trenkiz17/PC-Doctor) · Python e psutil | [Compare picos de CPU e memória na simulação](https://trenkiz17.github.io/portifolio/central/#PC-Doctor) |
-| Desenvolvimento web | [Fut Style](https://github.com/trenkiz17/futslyle-leo) · JavaScript | [Monte um pedido com tamanhos diferentes](https://trenkiz17.github.io/futslyle-leo/) |
+No AgroRisk, o produtor **desenha os limites da propriedade no mapa**. O sistema calcula a área em hectares e o perímetro, associa as safras ao terreno e reúne previsão do tempo e relatórios em PDF.
 
-### 🌱 [AgroRisk 2.0 · Trabalho de conclusão de curso](https://github.com/trenkiz17/Agro_risk2.0)
+[**Explorar o projeto**](https://github.com/trenkiz17/Agro_risk2.0)　·　`Python` `Flask` `MySQL` `Leaflet`
 
-Sistema de gestão agrícola que reúne propriedades, safras e condições climáticas. A interface web se comunica com uma API em Flask.
+## Experimente no navegador
 
-[**Ver todos os projetos por área →**](https://github.com/trenkiz17/trenkiz17/tree/main/estudos) · [Explorar nove guias interativos](https://trenkiz17.github.io/portifolio/central/)
+| ChamadoTI · Suporte | IndusView · Automação |
+| :--- | :--- |
+| [![Painel de chamados com dados fictícios](https://raw.githubusercontent.com/trenkiz17/ChamadoTI/main/docs/painel.png)](https://trenkiz17.github.io/portifolio/central/#ChamadoTI) | [![Simulador de reservatórios](https://raw.githubusercontent.com/trenkiz17/IndusView/main/painel.webp)](https://trenkiz17.github.io/portifolio/central/#IndusView) |
+| Abra um chamado, registre o atendimento e acompanhe a solução. | Simule uma falha na bomba e observe o nível dos reservatórios. |
+| [**Simular atendimento**](https://trenkiz17.github.io/portifolio/central/#ChamadoTI) · [Código](https://github.com/trenkiz17/ChamadoTI) | [**Operar a planta**](https://trenkiz17.github.io/portifolio/central/#IndusView) · [Código](https://github.com/trenkiz17/IndusView) |
 
-## Tecnologias que uso e estudo
+- **Infraestrutura** · [Compare picos de CPU e memória no PC Doctor](https://trenkiz17.github.io/portifolio/central/#PC-Doctor)
+- **Desenvolvimento web** · [Monte um pedido simulado na Fut Style](https://trenkiz17.github.io/futslyle-leo/)
+- **Dados** · [Remova linhas duplicadas de um CSV no AutoOffice](https://trenkiz17.github.io/portifolio/central/#AutoOffice)
+
+[**Ver todos os projetos por área →**](https://github.com/trenkiz17/trenkiz17/tree/main/estudos)
+
+<details>
+<summary><strong>Tecnologias que uso e estudo</strong></summary>
 
 | Área | Tecnologias |
 | --- | --- |
@@ -36,6 +40,8 @@ Sistema de gestão agrícola que reúne propriedades, safras e condições clim�
 | Sistemas | <img height="20" alt="Windows" src="https://img.shields.io/badge/WINDOWS-4682B4?style=for-the-badge&logo=windows&logoColor=white" /> <img height="20" alt="Ubuntu" src="https://img.shields.io/badge/UBUNTU-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" /> |
 | Banco de dados | <img height="20" alt="MySQL" src="https://img.shields.io/badge/MYSQL-00618A?style=for-the-badge&logo=mysql&logoColor=white" /> <img height="20" alt="SQLite" src="https://img.shields.io/badge/SQLITE-00607E?style=for-the-badge&logo=sqlite&logoColor=white" /> |
 | Ferramentas | <img height="20" alt="Git" src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img height="20" alt="GitHub" src="https://img.shields.io/badge/GITHUB-202020?style=for-the-badge&logo=github&logoColor=white" /> <img height="20" alt="VS Code" src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /> <img height="20" alt="Microsoft 365" src="https://img.shields.io/badge/MICROSOFT_365-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" /> |
+
+</details>
 
 ## 🐍 Atividade no GitHub
 
@@ -46,3 +52,4 @@ Sistema de gestão agrícola que reúne propriedades, safras e condições clim�
     <img width="100%" alt="Animação das contribuições de Leonardo Silva: cobrinha percorrendo o gráfico" src="https://raw.githubusercontent.com/trenkiz17/trenkiz17/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
+
