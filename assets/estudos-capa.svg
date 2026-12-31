@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="212" viewBox="0 0 1080 212" role="img" aria-labelledby="title">
+<title id="title">Estudos e projetos de Leonardo Barbosa Silva</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0b192a"/><stop offset="1" stop-color="#103947"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.4" fill="#7ce6de" opacity=".23"/></pattern>
+</defs>
+<rect width="1080" height="212" rx="20" fill="url(#bg)"/>
+<rect x="630" width="440" height="212" fill="url(#dots)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="42" y="49" font-size="17" font-weight="bold" letter-spacing="3" fill="#68efd0">LEONARDO BARBOSA SILVA</text>
+<text x="38" y="120" font-size="54" font-weight="bold" fill="#f4faff">Estudos e projetos</text>
+<text x="42" y="168" font-size="23" fill="#bfdae4">Suporte  /  Automação  /  Desenvolvimento</text>
+</g>
+<g stroke-linejoin="round" stroke-width="3">
+<path d="M725 137l135-55 135 55-135 55Z" stroke="#76a9ff" fill="#173d61"/>
+<path d="M725 106l135-55 135 55-135 55Z" stroke="#69d7ef" fill="#135164"/>
+<path d="M725 75l135-55 135 55-135 55Z" stroke="#62f1cb" fill="#12675e"/>
+<path d="M836 62l-34 13 34 13m48-26 34 13-34 13m-11-32-26 38" stroke="#e3ffb2" fill="none" stroke-width="6" stroke-linecap="round"/>
+</g></svg>
