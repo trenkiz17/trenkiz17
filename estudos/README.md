@@ -1,59 +1,133 @@
-# Projetos por área
+<img width="100%" src="https://raw.githubusercontent.com/trenkiz17/trenkiz17/main/assets/estudos-capa.svg" alt="Estudos e projetos de Leonardo Barbosa Silva">
 
-[Perfil](https://github.com/trenkiz17) · [Portfólio](https://trenkiz17.github.io/portifolio/) · [Central de Projetos](https://trenkiz17.github.io/portifolio/central/)
+<div align="center">
 
-## Projeto de conclusão de curso
+[**Perfil**](https://github.com/trenkiz17)　·　[**Portfólio**](https://trenkiz17.github.io/portifolio/)　·　[**Central de Projetos ↗**](https://trenkiz17.github.io/portifolio/central/)
 
-[**AgroRisk 2.0**](https://github.com/trenkiz17/Agro_risk2.0) · O cadastro de uma propriedade começa no mapa. A demarcação em GeoJSON conecta o cálculo de área, o monitoramento climático e o acompanhamento das safras. A interface em JavaScript consulta uma API Flask com MySQL.
+</div>
 
-## Nove guias interativos
+## Explorar
 
-Cada guia reúne uma demonstração no navegador, o código e as instruções para rodar a versão local. Os exemplos de diagnóstico e automação usam dados simulados.
+[AgroRisk](#agrorisk)　/　[Galeria](#galeria)　/　[Interfaces web](#interfaces-web)　/　[Python](#python-e-dados)　/　[Laravel](#php-e-laravel)
+
+## AgroRisk
+
+> 🌱 **Trabalho de conclusão de curso · Gestão agrícola**
+>
+> Tudo começa com o desenho do terreno no mapa. O AgroRisk calcula a área e o perímetro da propriedade. A partir daí, o produtor pode acompanhar as safras, consultar a previsão do tempo e gerar relatórios em PDF.
+>
+> `Leaflet` `GeoJSON` `JavaScript` `Flask` `MySQL`
+>
+> [**Conhecer o AgroRisk 2.0 →**](https://github.com/trenkiz17/Agro_risk2.0)
+
+## Galeria
+
+Clique em uma tela para abrir o guia interativo. Cada guia inclui uma demonstração no navegador e instruções para executar o projeto no computador.
 
 ### Suporte e infraestrutura
 
-| Código | Guia | O que experimentar |
-| --- | --- | --- |
-| [ChamadoTI](https://github.com/trenkiz17/ChamadoTI) | [Abrir guia](https://trenkiz17.github.io/portifolio/central/#ChamadoTI) | Simule a abertura, o atendimento e a resolução de um chamado. |
-| [PC Doctor](https://github.com/trenkiz17/PC-Doctor) | [Abrir guia](https://trenkiz17.github.io/portifolio/central/#PC-Doctor) | Explore a prévia simulada ou baixe o monitor para medir CPU, memória e disco localmente. |
-| [LabOS](https://github.com/trenkiz17/LabOS) | [Abrir guia](https://trenkiz17.github.io/portifolio/central/#LabOS) | Abra janelas, salve notas e alterne entre os aplicativos do desktop virtual. |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://trenkiz17.github.io/portifolio/central/#ChamadoTI"><img width="100%" src="https://raw.githubusercontent.com/trenkiz17/ChamadoTI/main/docs/painel.png" alt="Tela do ChamadoTI"></a>
+<h4>ChamadoTI</h4>
+<p>Abra um chamado e acompanhe a solução.</p>
+<a href="https://trenkiz17.github.io/portifolio/central/#ChamadoTI"><strong>Testar</strong></a> · <a href="https://github.com/trenkiz17/ChamadoTI">Código</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://trenkiz17.github.io/portifolio/central/#PC-Doctor"><img width="100%" src="https://raw.githubusercontent.com/trenkiz17/PC-Doctor/main/painel.webp" alt="Tela do PC Doctor"></a>
+<h4>PC Doctor</h4>
+<p>Compare picos simulados de CPU e memória.</p>
+<a href="https://trenkiz17.github.io/portifolio/central/#PC-Doctor"><strong>Testar</strong></a> · <a href="https://github.com/trenkiz17/PC-Doctor">Código</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://trenkiz17.github.io/portifolio/central/#LabOS"><img width="100%" src="https://raw.githubusercontent.com/trenkiz17/LabOS/main/painel.webp" alt="Tela do LabOS"></a>
+<h4>LabOS</h4>
+<p>Abra janelas e salve notas no desktop virtual.</p>
+<a href="https://trenkiz17.github.io/portifolio/central/#LabOS"><strong>Testar</strong></a> · <a href="https://github.com/trenkiz17/LabOS">Código</a>
+</td>
+</tr>
+</table>
 
-### Automação e consumo de energia
+### Automação e dados
 
-| Código | Guia | O que experimentar |
-| --- | --- | --- |
-| [IndusView](https://github.com/trenkiz17/IndusView) | [Abrir guia](https://trenkiz17.github.io/portifolio/central/#IndusView) | Opere uma planta virtual, provoque uma falha na bomba e acompanhe o nível dos tanques. |
-| [EnergyTrack](https://github.com/trenkiz17/EnergyTrack) | [Abrir guia](https://trenkiz17.github.io/portifolio/central/#EnergyTrack) | Compare o consumo mensal dos aparelhos e simule uma redução no tempo de uso. |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://trenkiz17.github.io/portifolio/central/#IndusView"><img width="100%" src="https://raw.githubusercontent.com/trenkiz17/IndusView/main/painel.webp" alt="Tela do IndusView"></a>
+<h4>IndusView</h4>
+<p>Simule uma falha na bomba e observe os tanques.</p>
+<a href="https://trenkiz17.github.io/portifolio/central/#IndusView"><strong>Testar</strong></a> · <a href="https://github.com/trenkiz17/IndusView">Código</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://trenkiz17.github.io/portifolio/central/#EnergyTrack"><img width="100%" src="https://raw.githubusercontent.com/trenkiz17/EnergyTrack/main/painel.webp" alt="Tela do EnergyTrack"></a>
+<h4>EnergyTrack</h4>
+<p>Altere o tempo de uso e compare o consumo mensal.</p>
+<a href="https://trenkiz17.github.io/portifolio/central/#EnergyTrack"><strong>Testar</strong></a> · <a href="https://github.com/trenkiz17/EnergyTrack">Código</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://trenkiz17.github.io/portifolio/central/#AutoOffice"><img width="100%" src="https://raw.githubusercontent.com/trenkiz17/AutoOffice/main/painel.webp" alt="Tela do AutoOffice"></a>
+<h4>AutoOffice</h4>
+<p>Remova linhas duplicadas de um arquivo CSV.</p>
+<a href="https://trenkiz17.github.io/portifolio/central/#AutoOffice"><strong>Testar</strong></a> · <a href="https://github.com/trenkiz17/AutoOffice">Código</a>
+</td>
+</tr>
+</table>
 
-### Dados e organização do trabalho
+### Estoque, agenda e finanças
 
-| Código | Guia | O que experimentar |
-| --- | --- | --- |
-| [AutoOffice](https://github.com/trenkiz17/AutoOffice) | [Abrir guia](https://trenkiz17.github.io/portifolio/central/#AutoOffice) | Remova duplicatas de um CSV no navegador ou organize cópias por extensão com Python. |
-| [StockFlow](https://github.com/trenkiz17/StockFlow) | [Abrir guia](https://trenkiz17.github.io/portifolio/central/#StockFlow) | Registre movimentações por código de barras e veja quais produtos precisam de reposição. |
-| [AgendaPro](https://github.com/trenkiz17/AgendaPro) | [Abrir guia](https://trenkiz17.github.io/portifolio/central/#AgendaPro) | Agende serviços, detecte conflitos por profissional e exporte compromissos para o calendário. |
-| [FinControl](https://github.com/trenkiz17/FinControl) | [Abrir guia](https://trenkiz17.github.io/portifolio/central/#FinControl) | Registre receitas e despesas e acompanhe a evolução de uma meta mensal. |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://trenkiz17.github.io/portifolio/central/#StockFlow"><img width="100%" src="https://raw.githubusercontent.com/trenkiz17/StockFlow/main/painel.webp" alt="Tela do StockFlow"></a>
+<h4>StockFlow</h4>
+<p>Movimente o estoque e identifique o que repor.</p>
+<a href="https://trenkiz17.github.io/portifolio/central/#StockFlow"><strong>Testar</strong></a> · <a href="https://github.com/trenkiz17/StockFlow">Código</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://trenkiz17.github.io/portifolio/central/#AgendaPro"><img width="100%" src="https://raw.githubusercontent.com/trenkiz17/AgendaPro/main/painel.webp" alt="Tela do AgendaPro"></a>
+<h4>AgendaPro</h4>
+<p>Teste dois agendamentos no mesmo horário.</p>
+<a href="https://trenkiz17.github.io/portifolio/central/#AgendaPro"><strong>Testar</strong></a> · <a href="https://github.com/trenkiz17/AgendaPro">Código</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://trenkiz17.github.io/portifolio/central/#FinControl"><img width="100%" src="https://raw.githubusercontent.com/trenkiz17/FinControl/main/painel.webp" alt="Tela do FinControl"></a>
+<h4>FinControl</h4>
+<p>Registre despesas e acompanhe a meta do mês.</p>
+<a href="https://trenkiz17.github.io/portifolio/central/#FinControl"><strong>Testar</strong></a> · <a href="https://github.com/trenkiz17/FinControl">Código</a>
+</td>
+</tr>
+</table>
 
-## Interfaces e JavaScript
+[↑ Voltar ao índice](#explorar)
 
-[**Portfólio bilíngue**](https://trenkiz17.github.io/portifolio/) · [Código do portfólio e da Central de Projetos](https://github.com/trenkiz17/portifolio)
+## Interfaces web
 
-| Projeto | O que experimentar | Código |
-| --- | --- | --- |
-| [Xexéu 5](https://trenkiz17.github.io/xexeu5beerrestaurante/) | Monte uma marmita e ajuste a quantidade na sacola. | [Cardápio](https://github.com/trenkiz17/xexeu5beerrestaurante) |
-| [VNS.CO](https://trenkiz17.github.io/trabalho-de-hack/) | Leia um guia e responda ao desafio. | [Trilha de estudos](https://github.com/trenkiz17/trabalho-de-hack) |
-| [Agenda local](https://trenkiz17.github.io/-LocalStorage/) | Busca sem acentos, favoritos e tema persistente. | [JavaScript e localStorage](https://github.com/trenkiz17/-LocalStorage) |
-| [Fut Style](https://trenkiz17.github.io/futslyle-leo/) | Filtros, seleção de tamanho e resumo de um pedido simulado. | [Loja](https://github.com/trenkiz17/futslyle-leo) |
-| [Simulador de elevador](https://trenkiz17.github.io/elevador-3d/) | Clique em **Testar rota** e acompanhe a fila de chamadas e os sensores. | [Painel](https://github.com/trenkiz17/elevador-3d) |
+| Projeto | Experimente no navegador | Código |
+| :--- | :--- | :--- |
+| [**Portfólio ↗**](https://trenkiz17.github.io/portifolio/) | Alterne entre português e inglês. | [Ver código](https://github.com/trenkiz17/portifolio) |
+| [**Fut Style ↗**](https://trenkiz17.github.io/futslyle-leo/) | Filtre produtos e monte um pedido simulado. | [Ver código](https://github.com/trenkiz17/futslyle-leo) |
+| [**Elevador 3D ↗**](https://trenkiz17.github.io/elevador-3d/) | Use **Testar rota** para acompanhar a fila e os sensores. | [Ver código](https://github.com/trenkiz17/elevador-3d) |
+| [**Agenda local ↗**](https://trenkiz17.github.io/-LocalStorage/) | Busque sem acentos e marque contatos favoritos. | [Ver código](https://github.com/trenkiz17/-LocalStorage) |
+| [**Xexéu 5 ↗**](https://trenkiz17.github.io/xexeu5beerrestaurante/) | Monte uma marmita e ajuste a quantidade na sacola. | [Ver código](https://github.com/trenkiz17/xexeu5beerrestaurante) |
+| [**VNS.CO ↗**](https://trenkiz17.github.io/trabalho-de-hack/) | Escolha uma trilha e responda ao desafio. | [Ver código](https://github.com/trenkiz17/trabalho-de-hack) |
 
 ## Python e dados
 
-- [Turma](https://github.com/trenkiz17/-Atividade-SQLAlchemy) — cadastro e consulta com Flask, SQLAlchemy e testes em SQLite.
-- [Análise de transações](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python) — limpeza, agrupamentos por estado e média móvel.
-- [Entrelinhas](https://github.com/trenkiz17/aula_Jinja_-Correto) — catálogo com busca sem acentos, formulários Jinja, API JSON e testes em Flask.
+| Repositório | O que pratiquei |
+| :--- | :--- |
+| [Análise de transações](https://github.com/trenkiz17/Atividade-de-Fixa-o-05-python) | Limpeza de dados, agrupamento por estado e cálculo de média móvel. |
+| [Entrelinhas](https://github.com/trenkiz17/aula_Jinja_-Correto) | Busca sem acentos, formulários Jinja e testes de uma API em Flask. |
+| [Turma](https://github.com/trenkiz17/-Atividade-SQLAlchemy) | Cadastro e consulta com SQLAlchemy e testes em SQLite. |
 
 ## PHP e Laravel
 
-- [Terras](https://github.com/trenkiz17/API-REST-em-Laravel) — cadastro de propriedades, validação e testes de integração.
-- [API de livros](https://github.com/trenkiz17/provatpa) — validação de ISBN e persistência em SQLite.
-- [FalaQ](https://github.com/trenkiz17/Sprint-05) — perguntas e eventos, com salas e paginação das perguntas.
+| Repositório | O que pratiquei |
+| :--- | :--- |
+| [Terras](https://github.com/trenkiz17/API-REST-em-Laravel) | Cadastro de propriedades, validação e testes de integração. |
+| [API de livros](https://github.com/trenkiz17/provatpa) | Validação de ISBN e persistência em SQLite. |
+| [FalaQ](https://github.com/trenkiz17/Sprint-05) | Organização de perguntas por sala e paginação em eventos. |
+
+---
+
+[↑ Voltar ao índice](#explorar)　·　[Ver o perfil](https://github.com/trenkiz17)　·　[Abrir o portfólio](https://trenkiz17.github.io/portifolio/)
